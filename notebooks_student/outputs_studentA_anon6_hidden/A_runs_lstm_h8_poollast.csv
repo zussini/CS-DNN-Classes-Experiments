@@ -1,0 +1,10 @@
+model,pooling,task_variant,seq_len,hidden,seed,best_test_acc,success,steps_ran,train_time_sec
+lstm,last,distractors,5,8,0,1.0,1,300,3.8986928462982178
+lstm,last,distractors,5,8,1,1.0,1,300,3.51438307762146
+lstm,last,distractors,5,8,2,1.0,1,300,3.5394015312194824
+lstm,last,distractors,10,8,0,1.0,1,300,3.3500583171844482
+lstm,last,distractors,10,8,1,1.0,1,300,3.494471549987793
+lstm,last,distractors,10,8,2,1.0,1,300,3.6090738773345947
+lstm,last,distractors,15,8,0,1.0,1,300,3.9224188327789307
+lstm,last,distractors,15,8,1,1.0,1,300,3.985557794570923
+lstm,last,distractors,15,8,2,1.0,1,300,4.222794055938721

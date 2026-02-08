@@ -1,0 +1,4 @@
+model,pooling,seq_len,hidden,P_success,mean_best_acc,std_best_acc,mean_steps
+lstm,last,25,8,0.6666666666666666,0.8404947916666666,0.276271124905192,600.0
+lstm,last,30,8,0.0,0.5240885416666666,0.0011276372445110038,600.0
+lstm,last,35,8,0.0,0.53125,0.0,600.0
